@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aml Hassan Esmail - Articles</title>
+    <link>https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/blogs.html</link>
+    <atom:link href="https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Articles by Aml Hassan Esmail on LLM security, AI engineering, federated learning, and NLP.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 25 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Building Secure LLM Applications: A Practical 14-Point Checklist Based on OWASP 2026</title>
+      <link>https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html</link>
+      <guid isPermaLink="true">https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A practical 14-point LLM security checklist for securing LLM applications and AI agents, based on the OWASP Top 10 for LLM Applications 2026: least privilege, prompt injection defenses, output handling, RAG and data protection.</description>
+      <category>LLM security checklist</category>
+      <category>securing LLM applications</category>
+      <category>OWASP Top 10 for LLM Applications 2026</category>
+      <category>prompt injection</category>
+      <category>AI agent security</category>
+      <category>GenAI security</category>
+    </item>
+    <item>
+      <title>What's Federated Learning and why is it needed?</title>
+      <link>https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/federated-learning-why-needed.html</link>
+      <guid isPermaLink="true">https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/federated-learning-why-needed.html</guid>
+      <pubDate>Mon, 11 Sep 2023 00:00:00 GMT</pubDate>
+      <description>A practical introduction to federated learning (FL): how it works, why it is needed, and how FL systems are categorized by data partitioning, models, privacy mechanisms, and cross-silo vs cross-device clients.</description>
+      <category>federated learning</category>
+      <category>privacy-preserving machine learning</category>
+      <category>cross-silo</category>
+      <category>cross-device</category>
+      <category>FedAvg</category>
+    </item>
+    <item>
+      <title>My Experience during Summer of Reproducibility with Flower</title>
+      <link>https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/summer-of-reproducibility-flower.html</link>
+      <guid isPermaLink="true">https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/summer-of-reproducibility-flower.html</guid>
+      <pubDate>Mon, 18 Dec 2023 00:00:00 GMT</pubDate>
+      <description>Lessons from reproducing a federated gradient-boosting (XGBoost) research paper with the Flower framework during the Summer of Reproducibility: experiment setup, Hydra, W&amp;B, and reproducibility practices.</description>
+      <category>Flower framework</category>
+      <category>federated learning</category>
+      <category>reproducibility</category>
+      <category>XGBoost</category>
+      <category>open source</category>
+    </item>
+    <item>
+      <title>Clustering bilingual texts -Arabic and English-</title>
+      <link>https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/clustering-bilingual-texts-ar-en.html</link>
+      <guid isPermaLink="true">https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/clustering-bilingual-texts-ar-en.html</guid>
+      <pubDate>Sun, 04 May 2025 00:00:00 GMT</pubDate>
+      <description>How to cluster bilingual Arabic and English texts fast on CPU using multilingual sentence embeddings and Louvain community detection, with a comparison of embedding models for accuracy and speed.</description>
+      <category>Arabic NLP</category>
+      <category>text clustering</category>
+      <category>multilingual embeddings</category>
+      <category>Louvain community detection</category>
+      <category>SentenceTransformers</category>
+    </item>
+  </channel>
+</rss>

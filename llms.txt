@@ -1,0 +1,20 @@
+# Aml Hassan Esmail
+
+> Applied Scientist II at Microsoft. AI Engineer and Data Scientist with 3+ years of experience designing data pipelines, evaluating models, fine-tuning LLMs, and shipping production-ready AI systems.
+
+This site hosts original technical articles and portfolio projects. Articles are plain HTML pages and may be quoted or cited with a link to the article URL.
+
+## Articles
+
+- [Building Secure LLM Applications: A Practical 14-Point Checklist Based on OWASP 2026](https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html): A practical 14-point LLM security checklist for securing LLM applications and AI agents, based on the OWASP Top 10 for LLM Applications 2026: least privilege, prompt injection defenses, output handling, RAG and data protection. (published 2026-10-24, updated 2026-10-25)
+- [What's Federated Learning and why is it needed?](https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/federated-learning-why-needed.html): A practical introduction to federated learning (FL): how it works, why it is needed, and how FL systems are categorized by data partitioning, models, privacy mechanisms, and cross-silo vs cross-device clients. (published 2023-09-11, updated 2026-10-24)
+- [My Experience during Summer of Reproducibility with Flower](https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/summer-of-reproducibility-flower.html): Lessons from reproducing a federated gradient-boosting (XGBoost) research paper with the Flower framework during the Summer of Reproducibility: experiment setup, Hydra, W&B, and reproducibility practices. (published 2023-12-18, updated 2026-10-24)
+- [Clustering bilingual texts -Arabic and English-](https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/clustering-bilingual-texts-ar-en.html): How to cluster bilingual Arabic and English texts fast on CPU using multilingual sentence embeddings and Louvain community detection, with a comparison of embedding models for accuracy and speed. (published 2025-05-04, updated 2026-10-24)
+
+## About the author
+
+- [Portfolio](https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/): experience, skills, and featured AI projects
+- [Projects](https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/projects.html): agentic AI, RAG, NLP, and ML projects
+- [LinkedIn](https://www.linkedin.com/in/aml-hassan-esmail/)
+- [GitHub](https://github.com/Aml-Hassan-Abd-El-hamid)
+- [Medium](https://medium.com/@amlhassanabdelhamid)

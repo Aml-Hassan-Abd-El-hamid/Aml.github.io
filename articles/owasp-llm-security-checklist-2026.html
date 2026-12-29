@@ -13,9 +13,108 @@
 
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Building Secure LLM Applications: A Practical 14-Point Checklist Based on OWASP 2026 | Aml Hassan Esmail</title>
-  <meta name="description"
-    content="A practical 14-point checklist for building safer LLM-powered applications, based on the OWASP GenAI LLM Top 10 (2026).">
+  <!-- seo:start -->
+  <title>LLM Security Checklist: 14 Steps to Secure LLM Applications (OWASP Top 10 2026) | Aml Hassan Esmail</title>
+  <meta name="description" content="A practical 14-point LLM security checklist for securing LLM applications and AI agents, based on the OWASP Top 10 for LLM Applications 2026: least privilege, prompt injection defenses, output handling, RAG and data protection.">
+  <meta name="keywords" content="LLM security checklist, securing LLM applications, OWASP Top 10 for LLM Applications 2026, prompt injection, AI agent security, GenAI security">
+  <meta name="author" content="Aml Hassan Esmail">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html">
+  <link rel="alternate" type="application/rss+xml" title="Aml Hassan Esmail - Articles" href="https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/feed.xml">
+  <meta property="og:site_name" content="Aml Hassan Esmail">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="LLM Security Checklist: 14 Steps to Secure LLM Applications (OWASP Top 10 2026) | Aml Hassan Esmail">
+  <meta property="og:description" content="A practical 14-point LLM security checklist for securing LLM applications and AI agents, based on the OWASP Top 10 for LLM Applications 2026: least privilege, prompt injection defenses, output handling, RAG and data protection.">
+  <meta property="og:url" content="https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html">
+  <meta property="og:image" content="https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/assets/img/profile-2026.jpg">
+  <meta property="article:published_time" content="2026-10-24T00:00:00Z">
+  <meta property="article:modified_time" content="2026-10-25T00:00:00Z">
+  <meta property="article:author" content="https://www.linkedin.com/in/aml-hassan-esmail/">
+  <meta property="article:section" content="LLM Security">
+  <meta property="article:tag" content="LLM security checklist">
+  <meta property="article:tag" content="securing LLM applications">
+  <meta property="article:tag" content="OWASP Top 10 for LLM Applications 2026">
+  <meta property="article:tag" content="prompt injection">
+  <meta property="article:tag" content="AI agent security">
+  <meta property="article:tag" content="GenAI security">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="LLM Security Checklist: 14 Steps to Secure LLM Applications (OWASP Top 10 2026) | Aml Hassan Esmail">
+  <meta name="twitter:description" content="A practical 14-point LLM security checklist for securing LLM applications and AI agents, based on the OWASP Top 10 for LLM Applications 2026: least privilege, prompt injection defenses, output handling, RAG and data protection.">
+  <meta name="twitter:image" content="https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/assets/img/profile-2026.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html#article",
+        "headline": "Building Secure LLM Applications: A Practical 14-Point Checklist Based on OWASP 2026",
+        "alternativeHeadline": "LLM Security Checklist: 14 Steps to Secure LLM Applications (OWASP Top 10 2026)",
+        "description": "A practical 14-point LLM security checklist for securing LLM applications and AI agents, based on the OWASP Top 10 for LLM Applications 2026: least privilege, prompt injection defenses, output handling, RAG and data protection.",
+        "url": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html"
+        },
+        "datePublished": "2026-10-24T00:00:00Z",
+        "dateModified": "2026-10-25T00:00:00Z",
+        "inLanguage": "en",
+        "author": {
+          "@type": "Person",
+          "@id": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/#person",
+          "name": "Aml Hassan Esmail",
+          "url": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/",
+          "jobTitle": "Applied Scientist II at Microsoft",
+          "image": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/assets/img/profile-2026.jpg",
+          "sameAs": [
+            "https://www.linkedin.com/in/aml-hassan-esmail/",
+            "https://github.com/Aml-Hassan-Abd-El-hamid",
+            "https://medium.com/@amlhassanabdelhamid"
+          ]
+        },
+        "publisher": {
+          "@id": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/#person"
+        },
+        "image": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/assets/img/profile-2026.jpg",
+        "articleSection": "LLM Security",
+        "keywords": "LLM security checklist, securing LLM applications, OWASP Top 10 for LLM Applications 2026, prompt injection, AI agent security, GenAI security",
+        "isPartOf": {
+          "@type": "Blog",
+          "name": "Aml Hassan Esmail - Articles",
+          "url": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/blogs.html"
+        },
+        "sameAs": [
+          "https://medium.com/@amlhassanabdelhamid/building-secure-llm-applications-a-practical-14-point-checklist-based-on-owasp-2026-dbabf0182124"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Articles",
+            "item": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/blogs.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Building Secure LLM Applications: A Practical 14-Point Checklist Based on OWASP 2026",
+            "item": "https://aml-hassan-abd-el-hamid.github.io/Aml.github.io/articles/owasp-llm-security-checklist-2026.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- seo:end -->
 
   <link href="../assets/img/dev_favicon.ico" rel="icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -62,7 +161,7 @@
           <h1 class="article-title">Building Secure LLM Applications: A Practical 14-Point Checklist Based on OWASP 2026</h1>
           <div class="article-meta">
             <span class="article-meta-chip"><i class="bi bi-person"></i> Aml Hassan Esmail</span>
-            <span class="article-meta-chip"><i class="bi bi-calendar3"></i> Draft - 2026</span>
+            <span class="article-meta-chip"><i class="bi bi-calendar3"></i> <time datetime="2026-10-24">Oct 2026</time></span>
             <span class="article-meta-chip"><i class="bi bi-shield-check"></i> OWASP GenAI</span>
           </div>
           <div class="article-intro">

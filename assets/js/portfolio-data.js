@@ -252,34 +252,80 @@ window.portfolioData = {
     "Machine Learning Cross-Skilling Nanodegree - Udacity",
     "CS50's Introduction to Computer Science - Harvard"
   ],
+  // SEO fields (published, updated, seoTitle, seoDescription, keywords, image, mediumUrl) are used by
+  // scripts/build-seo.mjs to generate article head tags, sitemap.xml, feed.xml, and llms.txt.
   articles: [
     {
       title: "Building Secure LLM Applications: A Practical 14-Point Checklist Based on OWASP 2026",
       url: "articles/owasp-llm-security-checklist-2026.html",
-      publication: "Portfolio Draft",
+      publication: "Portfolio Article",
       description:
-        "A practical security checklist for building safer LLM-powered applications, based on OWASP GenAI Top 10 (2026)."
+        "A practical security checklist for building safer LLM-powered applications, based on OWASP GenAI Top 10 (2026).",
+      seoTitle: "LLM Security Checklist: 14 Steps to Secure LLM Applications (OWASP Top 10 2026)",
+      seoDescription:
+        "A practical 14-point LLM security checklist for securing LLM applications and AI agents, based on the OWASP Top 10 for LLM Applications 2026: least privilege, prompt injection defenses, output handling, RAG and data protection.",
+      keywords: [
+        "LLM security checklist",
+        "securing LLM applications",
+        "OWASP Top 10 for LLM Applications 2026",
+        "prompt injection",
+        "AI agent security",
+        "GenAI security"
+      ],
+      section: "LLM Security",
+      published: "2026-10-24",
+      updated: "2026-10-25",
+      mediumUrl:
+        "https://medium.com/@amlhassanabdelhamid/building-secure-llm-applications-a-practical-14-point-checklist-based-on-owasp-2026-dbabf0182124"
     },
     {
       title: "What's Federated Learning and why is it needed?",
       url: "articles/federated-learning-why-needed.html",
       publication: "Portfolio Article",
       description:
-        "A practical introduction to federated learning, why it matters, and core categories of FL setups."
+        "A practical introduction to federated learning, why it matters, and core categories of FL setups.",
+      seoDescription:
+        "A practical introduction to federated learning (FL): how it works, why it is needed, and how FL systems are categorized by data partitioning, models, privacy mechanisms, and cross-silo vs cross-device clients.",
+      keywords: ["federated learning", "privacy-preserving machine learning", "cross-silo", "cross-device", "FedAvg"],
+      section: "Machine Learning",
+      published: "2023-09-11",
+      updated: "2026-10-24",
+      image: "https://cdn-images-1.medium.com/max/885/1*Z_oYE6zulr9G9TVOz8cmkg.jpeg",
+      mediumUrl:
+        "https://medium.com/@amlhassanabdelhamid/whats-federated-learning-and-why-is-it-needed-18831a0a4ee4"
     },
     {
       title: "My Experience during Summer of Reproducibility with Flower",
       url: "articles/summer-of-reproducibility-flower.html",
       publication: "Portfolio Article",
       description:
-        "A write-up of my reproducibility journey while building federated learning experiments with Flower."
+        "A write-up of my reproducibility journey while building federated learning experiments with Flower.",
+      seoDescription:
+        "Lessons from reproducing a federated gradient-boosting (XGBoost) research paper with the Flower framework during the Summer of Reproducibility: experiment setup, Hydra, W&B, and reproducibility practices.",
+      keywords: ["Flower framework", "federated learning", "reproducibility", "XGBoost", "open source"],
+      section: "Open Source and Federated Learning",
+      published: "2023-12-18",
+      updated: "2026-10-24",
+      image: "https://cdn-images-1.medium.com/max/1024/1*kmVa7GSmGegqQf20_Av-ng.jpeg",
+      mediumUrl:
+        "https://medium.com/@amlhassanabdelhamid/my-experience-during-summer-of-reproducibility-with-flower-dfe1b22bc1ff"
     },
     {
       title: "Clustering bilingual texts -Arabic and English-",
       url: "articles/clustering-bilingual-texts-ar-en.html",
       publication: "Portfolio Article",
       description:
-        "How I approached fast bilingual clustering and benchmarked embedding models for quality and speed."
+        "How I approached fast bilingual clustering and benchmarked embedding models for quality and speed.",
+      seoTitle: "Clustering Bilingual Arabic and English Texts with Embeddings and Louvain",
+      seoDescription:
+        "How to cluster bilingual Arabic and English texts fast on CPU using multilingual sentence embeddings and Louvain community detection, with a comparison of embedding models for accuracy and speed.",
+      keywords: ["Arabic NLP", "text clustering", "multilingual embeddings", "Louvain community detection", "SentenceTransformers"],
+      section: "NLP and Clustering",
+      published: "2025-05-04",
+      updated: "2026-10-24",
+      image: "https://cdn-images-1.medium.com/max/1024/1*8nWvK6vZxqfmZgL4T1FqjA.jpeg",
+      mediumUrl:
+        "https://medium.com/@amlhassanabdelhamid/clustering-bilingual-texts-arabic-and-english-469e26f1daa3"
     }
   ]
 };
