@@ -1,6 +1,6 @@
 // Generates search-engine and LLM discoverability files from assets/js/portfolio-data.js:
 //   - SEO <head> blocks (title, description, canonical, Open Graph, JSON-LD) between <!-- seo:start/end --> markers
-//   - static, crawlable article cards between <!-- articles:start/end --> markers
+//   - static, crawlable HTML for JS-rendered sections between <!-- <container-id>:start/end --> markers
 //   - sitemap.xml, feed.xml (RSS), llms.txt
 // Usage: node scripts/build-seo.mjs          (write files)
 //        node scripts/build-seo.mjs --check  (exit 1 if any generated output is stale)
@@ -219,9 +219,91 @@ const updatePage = (file, transform) => {
   pageOutputs.set(path, { original, updated });
 };
 
-const listingGrids = {
-  "index.html": { id: "latest-articles-grid", limit: 3 },
-  "blogs.html": { id: "articles-grid" }
+const list = (tag, className, items) => [
+  `<${tag}${className ? ` class="${className}"` : ""}>`,
+  ...items.map((item) => `  <li>${escapeHtml(item)}</li>`),
+  `</${tag}>`
+];
+
+// Static HTML mirroring the render functions in assets/js/portfolio-site.js, so crawlers that do not run
+// JavaScript still see the content. Keep both in sync when changing card markup.
+const renderers = {
+  highlights: () => data.highlights.map((entry) => `<li>${escapeHtml(entry)}</li>`),
+  skills: () =>
+    data.skillGroups.flatMap((group) => [
+      `<article class="skill-card">`,
+      `  <h3>${escapeHtml(group.title)}</h3>`,
+      ...list("ul", "skill-list", group.items).map((line) => "  " + line),
+      `</article>`
+    ]),
+  experience: () =>
+    data.experience.flatMap((job) => [
+      `<article class="timeline-item">`,
+      `  <h3 class="timeline-role">${escapeHtml(job.role)}</h3>`,
+      `  <p class="timeline-company">${escapeHtml(job.company)}</p>`,
+      `  <p class="timeline-meta">${escapeHtml(job.period + " | " + job.location)}</p>`,
+      ...list("ul", "timeline-bullets", job.bullets).map((line) => "  " + line),
+      `</article>`
+    ]),
+  projects: () =>
+    data.featuredProjects.flatMap((project) => [
+      `<article class="project-card">`,
+      `  <h3>${escapeHtml(project.title)}</h3>`,
+      `  <p>${escapeHtml(project.summary)}</p>`,
+      ...(project.highlights && project.highlights.length
+        ? list("ul", "project-highlights", project.highlights).map((line) => "  " + line)
+        : []),
+      ...(project.tags && project.tags.length
+        ? [
+            `  <div class="project-tags">`,
+            ...project.tags.map((tag) => `    <span class="tag">${escapeHtml(tag)}</span>`),
+            `  </div>`
+          ]
+        : []),
+      ...(project.link
+        ? [
+            `  <a class="card-link" href="${escapeHtml(project.link)}"${
+              project.openInNewTab ? ' target="_blank" rel="noopener noreferrer"' : ""
+            }>${escapeHtml(project.linkLabel || "Learn more")}</a>`
+          ]
+        : []),
+      `</article>`
+    ]),
+  publications: () =>
+    data.publications.flatMap((publication) => [
+      `<li>`,
+      `  <h3>${escapeHtml(publication.title)}</h3>`,
+      `  <p>${escapeHtml(publication.authors + " - " + publication.venue)}</p>`,
+      `</li>`
+    ]),
+  education: () =>
+    data.education.flatMap((entry) => [
+      `<li>`,
+      `  <h3>${escapeHtml(entry.title)}</h3>`,
+      `  <p>${escapeHtml(entry.details)}</p>`,
+      `</li>`
+    ]),
+  certificates: () => data.certificates.flatMap((certificate) => [`<li>`, `  <p>${escapeHtml(certificate)}</p>`, `</li>`]),
+  articles: (limit) => articleCards(typeof limit === "number" ? articles.slice(0, limit) : articles)
+};
+
+// Marker names match the container ids, e.g. <!-- skills-grid:start --> inside <div id="skills-grid">.
+const staticSections = {
+  "index.html": [
+    ["highlights-list", "highlights"],
+    ["skills-grid", "skills"],
+    ["experience-list", "experience"],
+    ["featured-projects-grid", "projects"],
+    ["publication-list", "publications"],
+    ["education-list", "education"],
+    ["certificates-list", "certificates"],
+    ["latest-articles-grid", "articles", 3]
+  ],
+  "projects.html": [["featured-projects-grid", "projects"]],
+  "blogs.html": [
+    ["articles-grid", "articles"],
+    ["publication-list-extended", "publications"]
+  ]
 };
 
 mainPages.forEach((page) => {
@@ -231,11 +313,9 @@ mainPages.forEach((page) => {
       lines.push(jsonLd(page.structured));
     }
     let result = replaceBlock(html, "seo", (indent) => indentLines(lines, indent));
-    const grid = listingGrids[page.file];
-    if (grid) {
-      const entries = grid.limit ? articles.slice(0, grid.limit) : articles;
-      result = replaceBlock(result, "articles", (indent) => indentLines(articleCards(entries), indent + "  "));
-    }
+    (staticSections[page.file] || []).forEach(([id, renderer, option]) => {
+      result = replaceBlock(result, id, (indent) => indentLines(renderers[renderer](option), indent + "  "));
+    });
     return result;
   });
 });

@@ -40,7 +40,7 @@
 
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/css/portfolio-modern.css?v=20261024-cream-1" rel="stylesheet">
+  <link href="assets/css/portfolio-modern.css?v=20261229-seo-1" rel="stylesheet">
 </head>
 
 <body data-page="projects">
@@ -85,7 +85,141 @@
           <p class="section-kicker">Featured</p>
           <h2>Recent AI Projects</h2>
         </div>
-        <div class="card-grid" id="featured-projects-grid"></div>
+        <div class="card-grid" id="featured-projects-grid">
+          <!-- featured-projects-grid:start -->
+            <article class="project-card">
+              <h3>Multi-Agent Web Scraping System</h3>
+              <p>Built an AI-powered scraping workflow that generates extraction logic directly from website HTML, avoiding manual CSS selector work.</p>
+              <ul class="project-highlights">
+                <li>Designed a multi-agent orchestrator for link extraction and structural page clustering.</li>
+                <li>Reused generated extraction logic across similar templates for efficient batch processing.</li>
+                <li>Extracted 1k+ Arabic news articles in one run with only 3 LLM calls, pagination support, and deduplication.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">Agentic AI</span>
+                <span class="tag">LLMs</span>
+                <span class="tag">Web scraping</span>
+              </div>
+              <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/AI-Agent-for-Web-Scraping">View project on GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>Arabic Islamic Inheritance RAG System</h3>
+              <p>Implemented a retrieval-augmented generation system for complex Islamic inheritance questions using dense retrieval and generation.</p>
+              <ul class="project-highlights">
+                <li>Built multi-format ingestion for JSON Q&amp;A data and TXT corpora.</li>
+                <li>Tested three embedding models and integrated Qwen2.5:7B via Ollama.</li>
+                <li>Improved answer accuracy by 12.5% over baseline generation.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">RAG</span>
+                <span class="tag">FAISS</span>
+                <span class="tag">SentenceTransformer</span>
+                <span class="tag">PyTorch</span>
+              </div>
+              <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/Islamic-inheritance-using-AI-qias-2025/tree/main/RAG">View project on GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>Bilingual Text Clustering (Arabic/English)</h3>
+              <p>Developed a fast bilingual clustering pipeline using Louvain community detection and embedding-model benchmarking.</p>
+              <ul class="project-highlights">
+                <li>Benchmarked multiple embedding backbones for speed/quality trade-offs.</li>
+                <li>Optimized clustering for practical multilingual text analytics use.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">NLP</span>
+                <span class="tag">Clustering</span>
+                <span class="tag">SentenceTransformer</span>
+                <span class="tag">PyTorch</span>
+              </div>
+              <a class="card-link" href="articles/clustering-bilingual-texts-ar-en.html">Read project article</a>
+            </article>
+            <article class="project-card">
+              <h3>AI Lip Sync Application</h3>
+              <p>Built a lip-sync app with Wav2Lip + Streamlit to synchronize image/video lip movement with arbitrary speech audio.</p>
+              <ul class="project-highlights">
+                <li>Supports multilingual audio input.</li>
+                <li>Reached 40+ GitHub stars.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">Wav2Lip</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">Generative media</span>
+              </div>
+              <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/ai-lip-sync-app">View project on GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>Semantic Search in Text</h3>
+              <p>Built an asymmetric semantic-search system for query-to-document retrieval and compared embedding and distance-metric strategies.</p>
+              <ul class="project-highlights">
+                <li>Experimented with multiple embedding models for retrieval quality.</li>
+                <li>Evaluated distance metrics to optimize query-to-text matching performance.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">Semantic Search</span>
+                <span class="tag">NLP</span>
+                <span class="tag">Embeddings</span>
+              </div>
+              <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/Semantic-Search-in-articles-using-NLP">View project on GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>Cat Breed Classification</h3>
+              <p>Developed a full-stack web app to classify cat breeds using a curated multi-source image dataset.</p>
+              <ul class="project-highlights">
+                <li>Combined three datasets with Google Images to strengthen dataset coverage.</li>
+                <li>Used PyTorch for modeling with Flask backend and custom front-end.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">Computer Vision</span>
+                <span class="tag">PyTorch</span>
+                <span class="tag">Flask</span>
+              </div>
+              <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/cat-breeds-classification-website">View project on GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>Fraud Detection using Federated Learning</h3>
+              <p>Built a cross-silo federated fraud-detection pipeline and banking demo application as a graduation project.</p>
+              <ul class="project-highlights">
+                <li>Reached 98% accuracy and 93% AUC on fraud detection.</li>
+                <li>Applied federated-learning training flow across distributed data silos.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">Federated Learning</span>
+                <span class="tag">Fraud Detection</span>
+                <span class="tag">Machine Learning</span>
+              </div>
+              <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/Fraud_Detection_using_Federated_Learning_AND_bank_application">View project on GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>RiverPay Exception Agent</h3>
+              <p>Designed an agentic fraud-operations decision engine that applies deterministic policy rules with evidence lookups and safety gates.</p>
+              <ul class="project-highlights">
+                <li>Implemented policy-driven decisioning over event, customer, ledger, and sanctions evidence.</li>
+                <li>Added rulebook compiler and validation tests to keep behavior reproducible and auditable.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">Agentic AI</span>
+                <span class="tag">FinTech</span>
+                <span class="tag">Policy Engine</span>
+                <span class="tag">Testing</span>
+              </div>
+              <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/fraud_detection_agentic_solution">View project on GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>The Finder (Arabic Product Similarity Search)</h3>
+              <p>Built an Arabic-first product similarity search app under tight time constraints using multilingual embeddings.</p>
+              <ul class="project-highlights">
+                <li>Evaluated model options for Arabic product matching quality and latency.</li>
+                <li>Delivered a working Streamlit demo for semantic product retrieval.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tag">Semantic Search</span>
+                <span class="tag">Arabic NLP</span>
+                <span class="tag">Streamlit</span>
+              </div>
+              <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/The-finder">View project on GitHub</a>
+            </article>
+          <!-- featured-projects-grid:end -->
+        </div>
       </div>
     </section>
   </main>

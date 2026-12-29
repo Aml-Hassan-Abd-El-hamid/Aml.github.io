@@ -1,0 +1,22 @@
+name: Check generated SEO files
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check-seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify sitemap, feed, llms.txt, and SEO blocks are up to date
+        run: node scripts/build-seo.mjs --check

@@ -81,7 +81,7 @@
 
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/css/portfolio-modern.css?v=20261024-cream-1" rel="stylesheet">
+  <link href="assets/css/portfolio-modern.css?v=20261229-seo-1" rel="stylesheet">
 </head>
 
 <body data-page="home">
@@ -128,7 +128,13 @@
             target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
         </div>
 
-        <ul class="hero-highlights" id="highlights-list"></ul>
+        <ul class="hero-highlights" id="highlights-list">
+          <!-- highlights-list:start -->
+            <li>3+ years building AI and data systems for production use</li>
+            <li>50% improvement in product image-text matching via BLIP fine-tuning</li>
+            <li>1k+ Arabic news articles extracted in a single automated run</li>
+          <!-- highlights-list:end -->
+        </ul>
       </div>
     </div>
   </section>
@@ -197,7 +203,50 @@
         <h2>Technical Strengths</h2>
         <p>Focused on applied AI systems, strong experimentation, and production-ready delivery.</p>
       </div>
-      <div class="skills-grid" id="skills-grid"></div>
+      <div class="skills-grid" id="skills-grid">
+        <!-- skills-grid:start -->
+          <article class="skill-card">
+            <h3>Data Science &amp; Analytics</h3>
+            <ul class="skill-list">
+              <li>Statistical model evaluation</li>
+              <li>Exploratory data analysis</li>
+              <li>Pandas and SQL</li>
+              <li>Experiment design</li>
+              <li>Data pipeline development (ingestion, cleaning, transformation)</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Generative AI &amp; Agentic Frameworks</h3>
+            <ul class="skill-list">
+              <li>Agentic AI system design</li>
+              <li>LangGraph and multi-agent orchestration</li>
+              <li>RAG pipelines</li>
+              <li>Prompt engineering</li>
+              <li>LLM fine-tuning (Arabic and English)</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Machine Learning / Deep Learning</h3>
+            <ul class="skill-list">
+              <li>PyTorch</li>
+              <li>Vision-language models (BLIP, CLIP)</li>
+              <li>Text-to-Speech pipelines</li>
+              <li>Whisper</li>
+              <li>SentenceTransformer</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Data Platforms &amp; Deployment</h3>
+            <ul class="skill-list">
+              <li>FAISS vector search</li>
+              <li>Unstructured data processing (PDF, HTML, image, audio-to-text)</li>
+              <li>Microsoft Azure and Azure AI Foundry</li>
+              <li>FastAPI and REST APIs</li>
+              <li>CI/CD with GitHub Actions</li>
+            </ul>
+          </article>
+        <!-- skills-grid:end -->
+      </div>
     </div>
   </section>
 
@@ -207,7 +256,58 @@
         <p class="section-kicker">Experience</p>
         <h2>Work History</h2>
       </div>
-      <div class="timeline" id="experience-list"></div>
+      <div class="timeline" id="experience-list">
+        <!-- experience-list:start -->
+          <article class="timeline-item">
+            <h3 class="timeline-role">Applied Scientist II</h3>
+            <p class="timeline-company">Microsoft</p>
+            <p class="timeline-meta">May 2026 - Present | Egypt (Hybrid)</p>
+            <ul class="timeline-bullets">
+              <li>Part of the CoreAI Applied Engineering team, building and deploying agentic AI solutions and LLM-powered pipelines for enterprise clients.</li>
+              <li>Delivering solutions using Azure AI Foundry and Semantic Kernel with production-focused quality and reliability.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <h3 class="timeline-role">Applied Scientist</h3>
+            <p class="timeline-company">Microsoft</p>
+            <p class="timeline-meta">Dec 2024 - May 2026 | Egypt (Hybrid)</p>
+            <ul class="timeline-bullets">
+              <li>Designed and implemented rule-based and AI-driven pipelines to enrich large-scale e-commerce data with high-quality product images.</li>
+              <li>Ran controlled experiments across multiple vision-language models and fine-tuned BLIP with contrastive learning.</li>
+              <li>Achieved a 50% improvement in product image-text matching accuracy and optimized models for scalable inference.</li>
+              <li>Partnered with the Copilot team on shopping integration, prompt quality evaluation, and model experimentation.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <h3 class="timeline-role">Data Scientist</h3>
+            <p class="timeline-company">WideBot</p>
+            <p class="timeline-meta">Feb 2024 - Nov 2024 | Egypt (Hybrid)</p>
+            <ul class="timeline-bullets">
+              <li>Automated TTS data pipelines (collection, cleaning, force-alignment, and sliding-window processing), boosting production capacity by 300%.</li>
+              <li>Fine-tuned XTTS V2 and fish-speech models for Egyptian dialect generation.</li>
+              <li>Fine-tuned language models for Arabic summarization and evaluated with cosine-similarity metrics (73-94% accuracy).</li>
+              <li>Designed and deployed production FastAPI services for text summarization and TTS workloads.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <h3 class="timeline-role">Coding Instructor (Project-Based)</h3>
+            <p class="timeline-company">iSchool</p>
+            <p class="timeline-meta">Nov 2023 - Feb 2024 | Remote</p>
+            <ul class="timeline-bullets">
+              <li>Taught Python and CS fundamentals to 80+ students (ages 10-12) through project-based learning.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <h3 class="timeline-role">AI Engineer (Project-Based)</h3>
+            <p class="timeline-company">Flower Labs</p>
+            <p class="timeline-meta">Jul 2023 - Nov 2023 | Germany (Remote)</p>
+            <ul class="timeline-bullets">
+              <li>Built an open-source federated learning system replicating a research paper on gradient-boosting trees across 6 datasets.</li>
+              <li>Worked with Flower, Hydra, W&amp;B, Poetry, PyTorch, and XGBoost to structure reproducible experiments.</li>
+            </ul>
+          </article>
+        <!-- experience-list:end -->
+      </div>
     </div>
   </section>
 
@@ -218,7 +318,141 @@
         <h2>Selected AI Projects</h2>
         <p>Practical systems across agentic AI, RAG, multilingual NLP, and generative media applications.</p>
       </div>
-      <div class="card-grid" id="featured-projects-grid"></div>
+      <div class="card-grid" id="featured-projects-grid">
+        <!-- featured-projects-grid:start -->
+          <article class="project-card">
+            <h3>Multi-Agent Web Scraping System</h3>
+            <p>Built an AI-powered scraping workflow that generates extraction logic directly from website HTML, avoiding manual CSS selector work.</p>
+            <ul class="project-highlights">
+              <li>Designed a multi-agent orchestrator for link extraction and structural page clustering.</li>
+              <li>Reused generated extraction logic across similar templates for efficient batch processing.</li>
+              <li>Extracted 1k+ Arabic news articles in one run with only 3 LLM calls, pagination support, and deduplication.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Agentic AI</span>
+              <span class="tag">LLMs</span>
+              <span class="tag">Web scraping</span>
+            </div>
+            <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/AI-Agent-for-Web-Scraping">View project on GitHub</a>
+          </article>
+          <article class="project-card">
+            <h3>Arabic Islamic Inheritance RAG System</h3>
+            <p>Implemented a retrieval-augmented generation system for complex Islamic inheritance questions using dense retrieval and generation.</p>
+            <ul class="project-highlights">
+              <li>Built multi-format ingestion for JSON Q&amp;A data and TXT corpora.</li>
+              <li>Tested three embedding models and integrated Qwen2.5:7B via Ollama.</li>
+              <li>Improved answer accuracy by 12.5% over baseline generation.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">RAG</span>
+              <span class="tag">FAISS</span>
+              <span class="tag">SentenceTransformer</span>
+              <span class="tag">PyTorch</span>
+            </div>
+            <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/Islamic-inheritance-using-AI-qias-2025/tree/main/RAG">View project on GitHub</a>
+          </article>
+          <article class="project-card">
+            <h3>Bilingual Text Clustering (Arabic/English)</h3>
+            <p>Developed a fast bilingual clustering pipeline using Louvain community detection and embedding-model benchmarking.</p>
+            <ul class="project-highlights">
+              <li>Benchmarked multiple embedding backbones for speed/quality trade-offs.</li>
+              <li>Optimized clustering for practical multilingual text analytics use.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">NLP</span>
+              <span class="tag">Clustering</span>
+              <span class="tag">SentenceTransformer</span>
+              <span class="tag">PyTorch</span>
+            </div>
+            <a class="card-link" href="articles/clustering-bilingual-texts-ar-en.html">Read project article</a>
+          </article>
+          <article class="project-card">
+            <h3>AI Lip Sync Application</h3>
+            <p>Built a lip-sync app with Wav2Lip + Streamlit to synchronize image/video lip movement with arbitrary speech audio.</p>
+            <ul class="project-highlights">
+              <li>Supports multilingual audio input.</li>
+              <li>Reached 40+ GitHub stars.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Wav2Lip</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Generative media</span>
+            </div>
+            <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/ai-lip-sync-app">View project on GitHub</a>
+          </article>
+          <article class="project-card">
+            <h3>Semantic Search in Text</h3>
+            <p>Built an asymmetric semantic-search system for query-to-document retrieval and compared embedding and distance-metric strategies.</p>
+            <ul class="project-highlights">
+              <li>Experimented with multiple embedding models for retrieval quality.</li>
+              <li>Evaluated distance metrics to optimize query-to-text matching performance.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Semantic Search</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Embeddings</span>
+            </div>
+            <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/Semantic-Search-in-articles-using-NLP">View project on GitHub</a>
+          </article>
+          <article class="project-card">
+            <h3>Cat Breed Classification</h3>
+            <p>Developed a full-stack web app to classify cat breeds using a curated multi-source image dataset.</p>
+            <ul class="project-highlights">
+              <li>Combined three datasets with Google Images to strengthen dataset coverage.</li>
+              <li>Used PyTorch for modeling with Flask backend and custom front-end.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Computer Vision</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">Flask</span>
+            </div>
+            <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/cat-breeds-classification-website">View project on GitHub</a>
+          </article>
+          <article class="project-card">
+            <h3>Fraud Detection using Federated Learning</h3>
+            <p>Built a cross-silo federated fraud-detection pipeline and banking demo application as a graduation project.</p>
+            <ul class="project-highlights">
+              <li>Reached 98% accuracy and 93% AUC on fraud detection.</li>
+              <li>Applied federated-learning training flow across distributed data silos.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Federated Learning</span>
+              <span class="tag">Fraud Detection</span>
+              <span class="tag">Machine Learning</span>
+            </div>
+            <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/Fraud_Detection_using_Federated_Learning_AND_bank_application">View project on GitHub</a>
+          </article>
+          <article class="project-card">
+            <h3>RiverPay Exception Agent</h3>
+            <p>Designed an agentic fraud-operations decision engine that applies deterministic policy rules with evidence lookups and safety gates.</p>
+            <ul class="project-highlights">
+              <li>Implemented policy-driven decisioning over event, customer, ledger, and sanctions evidence.</li>
+              <li>Added rulebook compiler and validation tests to keep behavior reproducible and auditable.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Agentic AI</span>
+              <span class="tag">FinTech</span>
+              <span class="tag">Policy Engine</span>
+              <span class="tag">Testing</span>
+            </div>
+            <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/fraud_detection_agentic_solution">View project on GitHub</a>
+          </article>
+          <article class="project-card">
+            <h3>The Finder (Arabic Product Similarity Search)</h3>
+            <p>Built an Arabic-first product similarity search app under tight time constraints using multilingual embeddings.</p>
+            <ul class="project-highlights">
+              <li>Evaluated model options for Arabic product matching quality and latency.</li>
+              <li>Delivered a working Streamlit demo for semantic product retrieval.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Semantic Search</span>
+              <span class="tag">Arabic NLP</span>
+              <span class="tag">Streamlit</span>
+            </div>
+            <a class="card-link" href="https://github.com/Aml-Hassan-Abd-El-hamid/The-finder">View project on GitHub</a>
+          </article>
+        <!-- featured-projects-grid:end -->
+      </div>
       <div class="hero-actions" style="margin-top: 1.2rem;">
         <a class="btn btn-outline-brand" href="projects.html">View Full Projects</a>
       </div>
@@ -233,7 +467,14 @@
             <p class="section-kicker">Publication</p>
             <h2>Research</h2>
           </div>
-          <ul class="simple-list" id="publication-list"></ul>
+          <ul class="simple-list" id="publication-list">
+            <!-- publication-list:start -->
+              <li>
+                <h3>Gumball at QIAS 2025 Shared Task: Arabic LLM Automated Reasoning in Islamic Inheritance</h3>
+                <p>Aml Hassan Esmail, Eman Elrefai, Mohamed Lotfy Elrefai - ArabicNLP Conference 2025 (Association for Computational Linguistics)</p>
+              </li>
+            <!-- publication-list:end -->
+          </ul>
         </div>
 
         <div class="col-lg-6">
@@ -241,9 +482,29 @@
             <p class="section-kicker">Education & Certificates</p>
             <h2>Academic Background</h2>
           </div>
-          <ul class="simple-list" id="education-list"></ul>
+          <ul class="simple-list" id="education-list">
+            <!-- education-list:start -->
+              <li>
+                <h3>B.Sc. in Computer Engineering</h3>
+                <p>Faculty of Engineering (Shoubra), Benha University (2018-2023) - GPA: 3.0 (80.53%)</p>
+              </li>
+              <li>
+                <h3>Graduation Project - Fraud Detection with Federated Learning</h3>
+                <p>Delivered 98% accuracy and 93% AUC using a cross-silo federated learning model. Grade: Excellent.</p>
+              </li>
+            <!-- education-list:end -->
+          </ul>
           <div style="height: 1rem;"></div>
-          <ul class="simple-list" id="certificates-list"></ul>
+          <ul class="simple-list" id="certificates-list">
+            <!-- certificates-list:start -->
+              <li>
+                <p>Machine Learning Cross-Skilling Nanodegree - Udacity</p>
+              </li>
+              <li>
+                <p>CS50's Introduction to Computer Science - Harvard</p>
+              </li>
+            <!-- certificates-list:end -->
+          </ul>
         </div>
       </div>
     </div>
@@ -256,7 +517,7 @@
         <h2>Latest Articles</h2>
       </div>
       <div class="card-grid" id="latest-articles-grid">
-        <!-- articles:start -->
+        <!-- latest-articles-grid:start -->
           <article class="article-card">
             <h3><a href="articles/owasp-llm-security-checklist-2026.html">Building Secure LLM Applications: A Practical 14-Point Checklist Based on OWASP 2026</a></h3>
             <p class="article-meta">Portfolio Article</p>
@@ -275,7 +536,7 @@
             <p>A write-up of my reproducibility journey while building federated learning experiments with Flower.</p>
             <a class="card-link" href="articles/summer-of-reproducibility-flower.html">Read article</a>
           </article>
-        <!-- articles:end -->
+        <!-- latest-articles-grid:end -->
       </div>
       <div class="hero-actions" style="margin-top: 1.2rem;">
         <a class="btn btn-outline-brand" href="blogs.html">See All Articles</a>

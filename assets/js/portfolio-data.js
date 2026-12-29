@@ -290,7 +290,7 @@ window.portfolioData = {
       section: "Machine Learning",
       published: "2023-09-11",
       updated: "2026-10-24",
-      image: "https://cdn-images-1.medium.com/max/885/1*Z_oYE6zulr9G9TVOz8cmkg.jpeg",
+      image: "assets/img/articles/federated-learning/cover.jpeg",
       mediumUrl:
         "https://medium.com/@amlhassanabdelhamid/whats-federated-learning-and-why-is-it-needed-18831a0a4ee4"
     },
@@ -306,7 +306,7 @@ window.portfolioData = {
       section: "Open Source and Federated Learning",
       published: "2023-12-18",
       updated: "2026-10-24",
-      image: "https://cdn-images-1.medium.com/max/1024/1*kmVa7GSmGegqQf20_Av-ng.jpeg",
+      image: "assets/img/articles/flower-sor/cover.jpeg",
       mediumUrl:
         "https://medium.com/@amlhassanabdelhamid/my-experience-during-summer-of-reproducibility-with-flower-dfe1b22bc1ff"
     },
@@ -323,7 +323,7 @@ window.portfolioData = {
       section: "NLP and Clustering",
       published: "2025-05-04",
       updated: "2026-10-24",
-      image: "https://cdn-images-1.medium.com/max/1024/1*8nWvK6vZxqfmZgL4T1FqjA.jpeg",
+      image: "assets/img/articles/clustering/cover.jpeg",
       mediumUrl:
         "https://medium.com/@amlhassanabdelhamid/clustering-bilingual-texts-arabic-and-english-469e26f1daa3"
     }
